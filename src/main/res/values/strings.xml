@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="acc_desc">用于在定时任务中自动亮屏、上滑解锁、启动应用、模拟点击和滑动。本应用不联网，不收集任何数据。</string>
+</resources>
